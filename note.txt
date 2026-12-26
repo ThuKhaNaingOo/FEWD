@@ -1,0 +1,26 @@
+! || html:5
+shortcut key 
+alt + down arrow || up arrow
+multiple select => ctrl + D
+
+heading
+h1 to h6
+html element => open tag | attribute |content | close tag
+paragraph => lorem || lorem*5 || 
+word => lorem3 || lorem3*5
+
+a tag
+block element & inline element
+hr 
+br
+img
+blockquote
+abbr
+ H2O => 2 = sub script
+23=8 => 3 = superscript
+
+figure>> img & figcaption 
+bold => b 
+italic => i 
+
+aspect-ratio: 1 / 1;
